@@ -1,0 +1,11 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.slxc
+*.mex*
+slprj/
+codegen/
+*_autosave/
+# File rác của hệ điều hành
+.DS_Store
+Thumbs.db
