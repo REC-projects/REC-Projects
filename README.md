@@ -13,8 +13,8 @@ Chào mừng đến với kho lưu trữ dự án chính thức của **Robotics
 ├── README.md                  # Tài liệu giới thiệu chung về kho lưu trữ
 ├── CONTRIBUTING.md            # Hướng dẫn đóng góp và quy tắc làm việc nhóm
 └── projects/
-    └── crane-project/         # Dự án hiện tại: Cần cẩu (Crane)
+    └── crane-project/         # Tên dự án hiện tại.
         ├── cad-drawings/      # Bản vẽ kỹ thuật (CAD, PDF, DXF, STEP...)
         ├── matlab/            # Mã nguồn MATLAB / Simulink (tính toán, mô phỏng)
-        ├── instructions/      # Hướng dẫn lắp ráp, đấu nối, vận hành
+        ├── instructions/      # Hướng dẫn lắp ráp, đấu nối, vận hành, Bill of Materials,...
         └── media/             # Hình ảnh, video thử nghiệm thực tế
