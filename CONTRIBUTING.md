@@ -28,7 +28,7 @@ Cảm ơn bạn đã dành thời gian và tâm huyết đóng góp vào kho lư
 ## 2. Quy trình làm việc với Git
 
 ### Bước 1: Tải repository về máy (Clone)
-Nếu bạn chưa có bản sao dự án trên máy tính:
+Nếu bạn chưa có bản sao dự án trên máy tính (có thể chạy được trên terminal window):
 ```bash
 git clone <đường-dẫn-repo-của-CLB>
 cd <tên-thư-mục-repo>
