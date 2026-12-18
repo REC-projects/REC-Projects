@@ -43,7 +43,7 @@ git pull origin main
 
 ### Bước 3: Tạo nhánh (branch) mới
 Đặt tên nhánh theo định dạng: `<loại>/<tên-ngắn-gọn-không-dấu>`
-* `feat/...` : Thêm code, tính năng hoặc mô phỏng mới (VD: `feat/crane-pid-control`)
+* `new-feature/...` : Thêm code, tính năng hoặc mô phỏng mới (VD: `new-feature/crane-pid-control`)
 * `cad/...` : Thêm hoặc chỉnh sửa bản vẽ kỹ thuật (VD: `cad/crane-boom-drawing`)
 * `docs/...` : Cập nhật tài liệu hướng dẫn, báo cáo, BOM (VD: `docs/crane-assembly-guide`)
 * `fix/...` : Sửa lỗi code hoặc bản vẽ (VD: `fix/matlab-matrix-error`)
